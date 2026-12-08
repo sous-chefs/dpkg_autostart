@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the dpkg_autostart cookbook.
 
+## [1.0.1](https://github.com/sous-chefs/dpkg_autostart/compare/v1.0.0...v1.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([c3481e3](https://github.com/sous-chefs/dpkg_autostart/commit/c3481e3f5aa116870beb1d4dfad44eaa5cd5fb28))
+
 ## [1.0.0](https://github.com/sous-chefs/dpkg_autostart/compare/v0.4.16...v1.0.0) (2026-04-21)
 
 ### ⚠ BREAKING CHANGES
